@@ -1,29 +1,22 @@
 # Genome Deep Sequencing Analysis Project
 
 ## Objective
-This project aimed to facilitate a deep sequencing analysis on a selected marine metagenomic sample, with a primary focus on de novo sequence assembly and comparative analysis with known reference-based methods. The project was designed to deepen the understanding of metagenomic classifications, marine biodiversity health, and the usage of popular bioinformatic tools such as Bowtie2 and Samtools 
+This project aimed to facilitate a deep sequencing analysis on a selected marine metagenomic sample, with a primary focus on de novo sequence assembly and comparative analysis with known reference-based methods. The project was designed to deepen the understanding of metagenomic classifications, marine biodiversity health, and the usage of popular bioinformatic tools such as Bowtie2 and Samtools. 
 
 ### Skills Learned
-[Bullet Points - Remove this afterwards]
-
-- Advanced understanding of SIEM concepts and practical application.
-- Proficiency in analyzing and interpreting network logs.
-- Ability to generate and recognize attack signatures and patterns.
-- Enhanced knowledge of network protocols and security vulnerabilities.
-- Development of critical thinking and problem-solving skills in cybersecurity.
+- Preprocessing FATSQ files in Powershell and Linux, obtaining paired-end genomic sequences.
+- Reference-based alignment on related genome to obtain significantly expressed single-nucleotide polymorphisms (SNPs).
+- De novo assembly to create novel genome.
+- PCR amplicon interpretation. 
 
 ### Tools Used
-[Bullet Points - Remove this afterwards]
 
-- Security Information and Event Management (SIEM) system for log ingestion and analysis.
-- Network analysis tools (such as Wireshark) for capturing and examining network traffic.
-- Telemetry generation tools to create realistic network traffic and attack scenarios.
+- Bowtie2 for genome indexing and reference-based alignment and .sam file generation.
+- Samtools for sequence contig sorting, processing, and .bai file generation. 
+- BcfTools for variant calling on significant SNPs and indels, generating pileup of SNPs relative to reference genome.
+- Velvet for de novo assembly and further SNPs/indel determination.
+- Linux commands: Awk, Grep 
+
 
 ## Steps
-drag & drop screenshots here or use imgur and reference them using imgsrc
 
-Every screenshot should have some text explaining what the screenshot is about.
-
-Example below.
-
-*Ref 1: Network Diagram*
