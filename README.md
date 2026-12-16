@@ -1,9 +1,7 @@
-# Genome Deep Sequencing Analysis
+# Genome Deep Sequencing Analysis Project
 
 ## Objective
-[Brief Objective - Remove this afterwards]
-
-The Detection Lab project aimed to establish a controlled environment for simulating and detecting cyber attacks. The primary focus was to ingest and analyze logs within a Security Information and Event Management (SIEM) system, generating test telemetry to mimic real-world attack scenarios. This hands-on experience was designed to deepen understanding of network security, attack patterns, and defensive strategies.
+This project aimed to facilitate a deep sequencing analysis on a selected marine metagenomic sample, with a primary focus on de novo sequence assembly and comparative analysis with known reference-based methods. The project was designed to deepen the understanding of metagenomic classifications, marine biodiversity health, and the usage of popular bioinformatic tools such as Bowtie2 and Samtools 
 
 ### Skills Learned
 [Bullet Points - Remove this afterwards]
