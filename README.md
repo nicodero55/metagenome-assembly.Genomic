@@ -1,5 +1,7 @@
 # Genome Deep Sequencing Analysis Project
 
+<br/><a href="https://github.com/nicodero55/metagenome-assembly.Genomic/blob/main/FinalProject_NicolasEscudero.pptx">Full Project Explanation</a>
+
 ## Objective
 This project aimed to facilitate a deep sequencing analysis on a selected marine metagenomic sample, with a primary focus on de novo sequence assembly and comparative analysis with known reference-based methods. The project was designed to deepen the understanding of metagenomic classifications, marine biodiversity health, and the usage of popular bioinformatic tools such as Bowtie2 and Samtools. 
 
